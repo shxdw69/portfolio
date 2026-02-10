@@ -1,0 +1,118 @@
+.about {
+    padding: 50px 0px;
+
+    .heading {
+        text-align: center;
+        text-transform: uppercase;
+    }
+
+    .container {
+        display: flex;
+        justify-content: space-between;
+        gap: 50px;
+        width: 80%;
+        margin: auto;
+        margin-top: 50px;
+        align-items: stretch;
+
+        img {
+            width: 400px;
+            height: 100%;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+
+        .info {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            background: #2f2c2c;
+            border-radius: 10px;
+            padding: 50px;
+
+            h1 {
+                text-transform: uppercase;
+                font-size: 20px;
+            }
+
+            p {
+                line-height: 1.6;
+            }
+        }
+
+        .box {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+
+            .feature {
+                background: linear-gradient(135deg, #0a0a0a, #323131);
+                color: #ffffff;
+                padding: 10px;
+                border-radius: 10px;
+                width: 300px;
+                transition: all 0.35s linear;
+                border: 1px solid rgb(55, 53, 53);
+                box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.7);
+
+                &:hover {
+                    transform: scale(0.99);
+                    box-shadow: none;
+                }
+
+                h2 {
+                    text-transform: uppercase;
+                    margin-bottom: 10px;
+                }
+
+                p {
+                    line-height: normal;
+                }
+
+                i {
+                    font-size: 30px;
+                    color: #007BFF;
+                    margin-bottom: 10px;
+                }
+            }
+        }
+    }
+
+    .up-button {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        height: 50px;
+        width: 50px;
+        border-radius: 50%;
+        border: none;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #007BFF;
+        color: white;
+        transition: opacity 0.4s ease-in-out, transform 0.4s ease-in-out;
+    }
+
+    .up-button.show {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .up-button.hide {
+        opacity: 0;
+        transform: translateY(20px);
+        pointer-events: none;
+    }
+
+
+    .up-button:hover {
+        background-color: #0056b3;
+    }
+
+    i {
+        font-size: 20px;
+        color: white;
+    }
+}

@@ -1,0 +1,52 @@
+.skills {
+
+  h1 {
+    text-align: center;
+    padding-top: 50px;
+    text-transform: uppercase;
+  }
+
+  .container {
+    width: 80%;
+    margin: auto;
+    padding: 50px 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px 50px;
+  }
+
+  .box {
+    background-color: rgb(0, 0, 0);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    border-radius: 10px;
+  }
+
+  .title {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .bar {
+    height: 20px;
+    width: 100%;
+    background-color: #161513;
+    border-radius: 5px;
+    margin-top: 10px;
+    overflow: hidden;
+  }
+
+  .p90 { width: 90%; }
+  .p80 { width: 80%; }
+  .p75 { width: 75%; }
+  .p70 { width: 70%; }
+  .p65 { width: 65%; }
+  .p50 { width: 50%; }
+
+  .p90, .p80, .p75, .p70, .p65, .p50 {
+    height: 100%;
+    border-radius: 5px;
+    background: linear-gradient(90deg, #215fd3, #8e92de);
+  }
+}
+
